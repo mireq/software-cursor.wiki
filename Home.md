@@ -1,1 +1,1 @@
-Welcome to the software-cursor wiki!
+Software cursor
